@@ -100,6 +100,8 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 * Cai et al, 2019. [Deep Learning-Based Prediction of Drug-Induced Cardiotoxicity](https://pubs.acs.org/doi/10.1021/acs.jcim.8b00769). [[Code](https://github.com/ChengF-Lab/deephERG)]
 * Ogura et al, 2019. [Support Vector Machine model for hERG inhibitory activities based on the integrated hERG database using descriptor selection by NSGA-II](https://www.nature.com/articles/s41598-019-47536-3). [[Data](https://drugdesign.riken.jp/hERGdb/)]
 * Lombardo et al, 2018. [In Silico Absorption, Distribution, Metabolism, Excretion, and Pharmacokinetics (ADME-PK): Utility and Best Practices](https://pubs.acs.org/doi/10.1021/acs.jmedchem.7b00487).
+* Yasini, 2025. [StereoAwareGNN: Stereo-aware graph neural network for blood-brain barrier permeability prediction with explicit 3D stereochemical encoding (0.96 external AUC)](https://github.com/abinittio/StereoAwareGNN). [[Web App](https://stereoawaregnn.streamlit.app)]
+* Yasini, 2025. [Insilico Drug Discovery Toolkit: Comprehensive ADMET prediction covering monoamine transporter profiling (0.968 AUC), hERG cardiotoxicity (0.91 AUC), CYP450 metabolism, and abuse liability](https://github.com/abinittio/Insilico-Drug-Discovery-Toolkit). [[Web App](https://insilico-drug-discovery-toolkit.streamlit.app)]
 
 
 <a id="papers-synthetic-accessibility"></a>
@@ -164,6 +166,9 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 * [rd_filters](https://github.com/PatWalters/rd_filters)
 * [Small-World Search](https://sw.docking.org/search.html)
 * [TorchDrug](https://torchdrug.ai/)
+* [StereoAwareGNN](https://github.com/abinittio/StereoAwareGNN) - Stereo-aware GNN for BBB permeability prediction with explicit 3D stereochemical encoding.
+* [Insilico Drug Discovery Toolkit](https://github.com/abinittio/Insilico-Drug-Discovery-Toolkit) - ADMET prediction suite for monoamine transporters, hERG cardiotoxicity, CYP450 metabolism, and abuse liability.
+* [DoseTrack](https://github.com/abinittio/dosetrack-v4) - Mechanistic PK/PD simulation for lisdexamfetamine with Michaelis-Menten kinetics and RK4 ODE solver.
 
 
 ## Blogs
