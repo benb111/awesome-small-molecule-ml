@@ -155,6 +155,7 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 <a id="frameworks"></a>
 ## Frameworks, Libraries, and Software Tools
 * [AutoDock Vina](https://autodock-vina.readthedocs.io/en/latest/index.html)
+* [Bento](https://github.com/LigandPro/Bento)
 * [BioPandas](http://rasbt.github.io/biopandas/)
 * [Chemprop](https://github.com/chemprop/chemprop)
 * [DeepChem](https://deepchem.io/) [[Tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials)]
