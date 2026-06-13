@@ -160,6 +160,7 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 * [DeepChem](https://deepchem.io/) [[Tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials)]
 * [Open Babel](http://openbabel.org/wiki/Main_Page)
 * [pdb-tools](http://www.bonvinlab.org/pdb-tools/)
+* [posecheck-fast](https://github.com/LigandPro/posecheck-fast)
 * [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/en/latest/)
 * [rd_filters](https://github.com/PatWalters/rd_filters)
 * [Small-World Search](https://sw.docking.org/search.html)
