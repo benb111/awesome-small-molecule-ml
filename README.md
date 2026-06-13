@@ -158,6 +158,7 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 * [BioPandas](http://rasbt.github.io/biopandas/)
 * [Chemprop](https://github.com/chemprop/chemprop)
 * [DeepChem](https://deepchem.io/) [[Tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials)]
+* [HEDGEHOG](https://github.com/LigandPro/hedgehog)
 * [Open Babel](http://openbabel.org/wiki/Main_Page)
 * [pdb-tools](http://www.bonvinlab.org/pdb-tools/)
 * [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/en/latest/)
